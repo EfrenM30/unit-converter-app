@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit Converter App</title>
+    <link rel="stylesheet" href="converter.css">
+    <script src="converter.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">Unit Converter App</h1>
+        <form action=""></form>
+        <div>
+            <p>Enter Value: </p>
+            <input type="text" name="Unit1" id="inputValue">
+        </div><br> <br>
+       <div>
+        <label for="fromUnit">From:</label>
+        <select name="" id="fromUnit">
+            <option value="meters">Meters</option>
+            <option value="kilometers">Kilometers</option>
+            <option value="centimeters">Centimeters</option>
+            <option value="feet">Feet</option>
+            <option value="inches">Inches</option>
+        </select>
+       </div><br> <br>
+       <div>
+        <label for="toUnit">To:</label>
+        <select name="" id="toUnit">
+            <option value="meters">Meters</option>
+            <option value="kilometers">Kilometers</option>
+            <option value="centimeters">Centimeters</option>
+            <option value="feet">Feet</option>
+            <option value="inches">Inches</option>
+        </select> <br><br><br>
+
+        <button type="button" onclick="convert()">Convert</button>
+       </div>
+       <h3 id="feedback"></h3>
+    </div>
+</body>
+</html>
